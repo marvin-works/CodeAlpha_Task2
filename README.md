@@ -96,13 +96,15 @@ Task2-EDA/
 1. Clone this repository.
 
 ```bash
-git clone https://github.com/your-username/your-repository-name.git
+git clone https://github.com/marvin-works/CodeAlpha_Task2
+.git
 ```
 
 2. Navigate to the project folder.
 
 ```bash
-cd your-repository-name
+cd CodeAlpha_Task2
+
 ```
 
 3. Install the required libraries.
